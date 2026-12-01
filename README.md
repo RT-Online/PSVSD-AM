@@ -9,6 +9,14 @@ Version **1.3.1** · Vita title ID **RTPSV0001** · Package version **01.33**
 The launcher displays the `1.3` series. The app and update metadata show `1.3.1`.
 See [the Vita test guide](docs/UPDATE_TEST.md) for update, reboot and speed checks.
 
+## PSVSD Expander 5.2 hardware
+
+RefurbedTech's PSVSD Expander 5.2 provides internal microSD storage for PS Vita 1000 Wi-Fi and 3G models without occupying the game card slot. The accessory-port software in this repository is intended for the Wi-Fi installation; the 3G modem-slot installation uses a corresponding 3G storage plugin.
+
+- [Hardware details, compatibility and purchase information](https://refurbedtechonline.myshopify.com/pages/info-psvsd-expander)
+- [Installation guides and support](https://refurbedtechonline.myshopify.com/pages/support)
+- [Official RefurbedTech Shop storefront](https://shop.app/m/py4da7qcet)
+
 ## Features
 
 - Automatic mounting as `uma0:` extra storage or `ux0:` main storage.
