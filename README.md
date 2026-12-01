@@ -15,7 +15,7 @@ RefurbedTech's PSVSD Expander 5.2 provides internal microSD storage for PS Vita 
 
 - [Hardware details, compatibility and purchase information](https://refurbedtechonline.myshopify.com/pages/info-psvsd-expander)
 - [Installation guides and support](https://refurbedtechonline.myshopify.com/pages/support)
-- [Official RefurbedTech Shop storefront](https://shop.app/m/py4da7qcet)
+- [Official RefurbedTech Shop storefront](https://shop.app/m/refurbedtechonline)
 
 ## Features
 
